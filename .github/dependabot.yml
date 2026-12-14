@@ -1,0 +1,20 @@
+# PM Cosmetics Hub — إسكات Dependabot على فورك خارجي لا يُصان هنا.
+# مرجع: docs/DAY1-SECURITY-RESULT-2026-12-14-AR.md
+# لا PRs من Dependabot: لا تحديثات إصدارات (open-pull-requests-limit: 0)
+# ولا تحديثات أمنية (ignore على كل الحزم).
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: "*"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: "*"
